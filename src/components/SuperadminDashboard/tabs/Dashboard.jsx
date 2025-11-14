@@ -204,7 +204,7 @@ const Dashboard = () => {
       </div>
     );
   }
-console.log(users)
+// console.log(users)
   return (
     <div className="min-h-screen py-6 px-2 md:px-8 bg-gray-300">
       {loading ? (
@@ -251,7 +251,7 @@ console.log(users)
           <Divider className="!border-[#d4e8fa] !my-6" />
 
           {/* Responsive Chart - 3D */}
-          <div className="w-2/3 flex flex-row items-center">
+          <div className="w-full flex flex-row items-center">
             <div className="w-full bg-white/40 backdrop-blur-2xl rounded-3xl shadow-2xl p-2 md:p-6 mt-4 border border-white/30">
               <h2 className="text-center font-bold text-[22px] md:text-2xl tracking-tight mb-2 bg-gradient-to-r from-[#3a6df0] via-[#e43ae3] to-[#38ae46] bg-clip-text text-transparent drop-shadow">
                 Registration Growth by Month
@@ -263,7 +263,7 @@ console.log(users)
               />
             </div>
 
-            <div className="m-2 w-full p-4 h-1/2 border-2 border-gray-300 rounded-lg shadow-md bg-white">
+            {/* <div className="m-2 w-full p-4 h-1/2 border-2 border-gray-300 rounded-lg shadow-md bg-white">
               <h2 className="text-lg font-semibold mb-2">Card Title</h2>
               <p className="text-gray-600 mb-4">
                 This is a simple card component. You can put any content here — text, buttons, or images.
@@ -271,7 +271,7 @@ console.log(users)
               <button className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
                 Learn More
               </button>
-            </div>
+            </div> */}
 
           </div>
         </>
